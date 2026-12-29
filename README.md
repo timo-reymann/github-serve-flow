@@ -1,5 +1,10 @@
 github-serve-flow
 ===
+
+<p align="center">
+	<img width="300" src="./.github/images/logo.png">
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/github-serve-flow)](https://github.com/timo-reymann/github-serve-flow/blob/main/LICENSE)
 [![GitHub Actions](https://github.com/timo-reymann/github-serve-flow/actions/workflows/main.yml/badge.svg)](https://github.com/timo-reymann/github-serve-flow/actions/workflows/main.yml)
