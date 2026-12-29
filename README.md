@@ -5,9 +5,7 @@ github-serve-flow
 [![GitHub Actions](https://github.com/timo-reymann/github-serve-flow/actions/workflows/main.yml/badge.svg)](https://github.com/timo-reymann/github-serve-flow/actions/workflows/main.yml)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/github-serve-flow?label=version)](https://github.com/timo-reymann/github-serve-flow/releases)
 
-<p align="center">
-    Zero-dependency Go HTTP server that serves GitHub Actions artifact files from a disk cache with rate limiting.
-</p>
+Zero-dependency Go HTTP server that serves GitHub Actions artifact files from a disk cache with rate limiting.
 
 ## Install
 
