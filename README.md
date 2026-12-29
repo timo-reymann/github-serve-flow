@@ -1,5 +1,6 @@
 github-serve-flow
 ===
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/github-serve-flow)](https://github.com/timo-reymann/github-serve-flow/blob/main/LICENSE)
 [![GitHub Actions](https://github.com/timo-reymann/github-serve-flow/actions/workflows/main.yml/badge.svg)](https://github.com/timo-reymann/github-serve-flow/actions/workflows/main.yml)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/github-serve-flow?label=version)](https://github.com/timo-reymann/github-serve-flow/releases)
@@ -8,21 +9,14 @@ github-serve-flow
     Zero-dependency Go HTTP server that serves GitHub Actions artifact files from a disk cache with rate limiting.
 </p>
 
-## Features
-- Serves individual files from GitHub Actions artifact zips via HTTP
-- Automatic artifact download and disk caching with TTL and size-based eviction
-- Per-IP sliding window rate limiting
-- Owner allowlist for access control
-- Correct content-type detection
-- Client-side cache headers
-- Concurrent fetch deduplication
+## Install
 
-## Requirements
+### Requirements
 - Go 1.22+ (for build)
 - GitHub personal access token with `actions:read` scope
 - Docker (optional, for container deployment)
 
-## Installation
+
 
 ### From source
 ```bash
@@ -74,16 +68,14 @@ Example:
 curl http://localhost:8080/your-org/your-repo/actions/runs/12345/artifacts/my-site/index.html
 ```
 
-## Contributing
-I love your input! I want to make contributing to this project as easy and transparent as possible, whether it's:
-
-- Reporting a bug
-- Discussing the current state of the configuration
-- Submitting a fix
-- Proposing new features
-- Becoming a maintainer
-
-To get started please read the [Contribution Guidelines](./CONTRIBUTING.md).
+## Features
+- Serves individual files from GitHub Actions artifact zips via HTTP
+- Automatic artifact download and disk caching with TTL and size-based eviction
+- Per-IP sliding window rate limiting
+- Owner allowlist for access control
+- Correct content-type detection
+- Client-side cache headers
+- Concurrent fetch deduplication
 
 ## Development
 
@@ -106,3 +98,17 @@ make build
 ```bash
 make cover
 ```
+
+## Contributing
+I love your input! I want to make contributing to this project as easy and transparent as possible, whether it's:
+
+- Reporting a bug
+- Discussing the current state of the configuration
+- Submitting a fix
+- Proposing new features
+- Becoming a maintainer
+
+To get started please read the [Contribution Guidelines](./CONTRIBUTING.md).
+
+## License
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
